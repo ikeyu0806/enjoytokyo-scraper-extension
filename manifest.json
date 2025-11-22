@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "EnjoyTokyo Event Scraper",
+  "version": "1.0",
+  "description": "EnjoyTokyoのイベント一覧からイベント情報を抽出",
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.enjoytokyo.jp/event/list/*", "https://www.enjoytokyo.jp/event/list/"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
+

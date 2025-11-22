@@ -1,0 +1,23 @@
+body {
+  width: 300px;
+  padding: 10px;
+  font-family: sans-serif;
+}
+
+.event {
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
+}
+
+.event a {
+  color: #007aff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+button {
+  padding: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
